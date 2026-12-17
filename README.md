@@ -1,4 +1,4 @@
-<h1 align="center">你好，我是超哥 AI</h1>
+<h1 align="center">你好，我是超哥</h1>
 
 <p align="center">
   <strong>一线 AI 落地实战派（FDE）｜专注做能直接用、能省时间、能算清账的开源 Agent Skill 与轻量化提效工具</strong>
