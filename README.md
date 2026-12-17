@@ -26,7 +26,6 @@
 | :--- | :--- | :--- |
 | [**personal-daily-podcast-skill**](https://github.com/chao-bro0104/personal-daily-podcast-skill) ⭐ **推荐** | **个人每日定制 AI 播客 Agent Skill** | 接入 8 大信息源去重，按你的认知阶段（`L0.5`→`L4`）零注水精讲，支持单语 / 中英双语交替、ID3 章节跳转、Token 私有 RSS，听完反馈越听越懂你 |
 | [**bilingual-book-pdf-skill**](https://github.com/chao-bro0104/bilingual-book-pdf-skill) | **左英右中 · 出版级双语对照 PDF 排版引擎** | 把英文原版书一键翻译并排版成「左页英文 · 右页中文」可打印 PDF，严格跨页段落级对齐、镜像装订留白（A5/B5）、动态双语目录 |
-| [**mikey-perspective-skill**](https://github.com/chao-bro0104/mikey-perspective-skill) | **Mikey 思维视角蒸馏 Agent Skill** | 基于一手视频与直播逐字稿提炼的心智模型、决策启发式与表达 DNA，方便切换视角拆解问题 |
 
 > 觉得哪个工具对你有帮助，欢迎点进仓库点亮右上角 **Star ⭐** 支持持续更新。
 
